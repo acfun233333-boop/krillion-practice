@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://acfun233333-boop.github.io/krillion-practice/sitemap.xml
