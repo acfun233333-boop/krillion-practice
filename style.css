@@ -38,6 +38,9 @@ a:hover { text-decoration: underline; }
 .nav a { color: var(--muted); }
 .nav a:hover, .nav a.active { color: #fff; text-decoration: none; }
 .wrap { max-width: 1080px; margin: 0 auto; padding: 20px; }
+.hero-bar { text-align: center; margin-bottom: 16px; }
+.hero-title { font-size: clamp(1.35rem, 2.8vw, 1.85rem); font-weight: 900; color: #fff; letter-spacing: -0.01em; margin-bottom: 4px; }
+.hero-sub { font-size: 0.92rem; color: var(--muted); max-width: 700px; margin: 0 auto; }
 .game-box {
   background: var(--card); border: 1px solid var(--border); border-radius: 18px;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); overflow: hidden;
