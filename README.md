@@ -16,3 +16,5 @@
 - ⛄ [Snowman Smash](https://acfun233333-boop.github.io/snowman-smash/) — Free Christmas Ragdoll Stress-Relief Game
 - 🎅 [2026 Nice or Naughty Test](https://acfun233333-boop.github.io/nice-or-naughty-test/) — 15s Holiday Quiz & Certificate
 - 🚓 [London Most Wanted 3D Walkthrough](https://acfun233333-boop.github.io/london-most-wanted-guide/) — All 30 Missions & Tracker
+
+<a href="https://foundplay.io/games/krillion-practice-25s-rarity-trivia-trainer?utm_source=badge" target="_blank" rel="noopener"><img src="https://foundplay.io/badge/krillion-practice-25s-rarity-trivia-trainer.svg?style=verified" alt="Play Krillion Practice on Foundplay" height="32"></a>
