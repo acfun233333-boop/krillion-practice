@@ -18,3 +18,4 @@
 - https://acfun233333-boop.github.io/krillion-practice/rare-programming-languages.html
 - https://acfun233333-boop.github.io/krillion-practice/rare-us-states.html
 - https://acfun233333-boop.github.io/krillion-practice/rare-moons-space.html
+- Simplified Chinese Edition (中文版): https://acfun233333-boop.github.io/krillion-practice/zh/

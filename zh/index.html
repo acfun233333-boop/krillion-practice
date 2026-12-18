@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="45A016v5JulVTiAPfw8WV8_ZdAjnf3reCNEuqM2Y7FA" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8TZXJ3XPX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F8TZXJ3XPX');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krillion 练习器 — 免费 25 秒冷门词知识问答训练（中文版）</title>
+  <meta name="description" content="专为 One in a Krillion 打造的 25 秒限时冷门词训练器！涵盖 12 大题库与 600+ 稀有度分级英文词汇，内置每日 5 轮挑战、无尽练习模式与 +100 冷门高分词表。">
+  <meta name="keywords" content="Krillion 练习器, One in a Krillion 攻略, 冷门词问答训练, 英文词汇稀有度游戏, 免费网页问答小游戏">
+  <link rel="canonical" href="https://acfun233333-boop.github.io/krillion-practice/zh/">
+  <link rel="alternate" hreflang="en" href="https://acfun233333-boop.github.io/krillion-practice/">
+  <link rel="alternate" hreflang="zh-CN" href="https://acfun233333-boop.github.io/krillion-practice/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://acfun233333-boop.github.io/krillion-practice/">
+  <meta property="og:title" content="Krillion 练习器 — 免费 25 秒冷门词知识问答训练">
+  <meta property="og:description" content="25 秒限时冷门词训练器：12 大分类、600+ 稀有度词条、每日 5 轮挑战与 +100 高分词速查表。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://acfun233333-boop.github.io/krillion-practice/zh/">
+  <meta property="og:image" content="https://acfun233333-boop.github.io/krillion-practice/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Krillion 练习器 — 免费 25 秒冷门词知识问答训练">
+  <meta name="twitter:description" content="25 秒限时冷门词训练器：12 大分类、600+ 稀有度词条、每日 5 轮挑战与 +100 高分词速查表。">
+  <meta name="twitter:image" content="https://acfun233333-boop.github.io/krillion-practice/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">🦐 Krillion 练习器 <span class="badge">每日训练</span></a>
+      <nav class="nav">
+        <a href="index.html" class="active">开始训练</a>
+        <a href="#strategy">高分策略</a>
+        <a href="#cheatsheet">+100 冷门词表</a>
+        <a href="../index.html">EN</a>
+        <a href="index.html" class="active">中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero-bar">
+      <h1 class="hero-title">Krillion 练习器 — 免费 25 秒冷门词知识问答训练</h1>
+      <p class="hero-sub">在 25 秒倒计时内抢答最冷门的英文答案（支持 1 字母拼写容错），覆盖 12 大题库与 600+ 稀有度词汇，免费免下载。</p>
+    </section>
+
+    <section class="game-box" aria-label="25秒冷门词训练模拟器">
+      <div class="game-head">
+        <div class="mode-tabs">
+          <button type="button" class="tab-btn active" id="modeDaily">📅 每日 5 轮挑战</button>
+          <button type="button" class="tab-btn" id="modeEndless">♾️ 无尽练习模式</button>
+        </div>
+        <div class="stats">
+          <div class="pill">得分 <strong id="statScore">0</strong></div>
+          <div class="pill">最高分 <strong id="statBest">0</strong></div>
+          <div class="pill">连胜 <strong id="statStreak">0</strong></div>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="timer-bar-wrap"><div class="timer-bar" id="timerBar"></div></div>
+        <div class="round-meta" id="roundMeta">每日挑战 • 第 1 / 5 轮</div>
+        <h2 class="prompt-title" id="promptTitle">正在加载题库...</h2>
+
+        <div class="input-row">
+          <input type="text" id="answerInput" class="answer-input" placeholder="输入你知道最冷门的英文答案（如 Osmium、Vaduz、Saluki）..." autocomplete="off" spellcheck="false">
+          <button type="button" class="btn btn-primary" id="btnSubmit">锁定答案</button>
+        </div>
+
+        <button type="button" class="btn btn-gold" id="btnNext" style="display:none;margin-top:8px;">下一轮 →</button>
+        <div class="feedback" id="feedbackBox"></div>
+        <div class="summary-box" id="summaryBox"></div>
+      </div>
+    </section>
+
+    <!-- Live Adsterra Native Banner -->
+    <div class="ad-wrap" aria-label="Advertisement">
+      <div id="container-1bdbbdad6a2acc6546c24332c0c0223d"></div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/1bdbbdad6a2acc6546c24332c0c0223d"></script>
+    </div>
+
+    <article class="card" id="strategy">
+      <h2>如何在 25 秒冷门词问答中稳拿 +100「万中无一」？</h2>
+      <p>
+        <strong>Krillion 练习器专为 One in a Krillion 类冷门词问答游戏打造，内置 12 大题库与 600+ 稀有度分级英文词条。</strong>每天生成全球统一的 5 轮挑战（5 字母以上单词自动支持 1 字母拼写容错），答完立刻展示高分策略与 +100 冷门示例词。
+      </p>
+      <div class="grid-2">
+        <div class="mini-card">
+          <strong>1. 立刻放弃脑海里的前 3 个词</strong>
+          看到「水果」别填 Apple 或 Mango，大众答案只能拿 25 分（浮游生物档），直接往热带冷门水果想！
+        </div>
+        <div class="mini-card">
+          <strong>2. 用小众地理区域做锚点</strong>
+          考「国家首都」时跳过西欧和大国，直接锁定中亚、太平洋岛国或袖珍国（如 Thimphu、Vaduz、Suva）。
+        </div>
+        <div class="mini-card">
+          <strong>3. 背熟「口袋 +100 短词」</strong>
+          每个大类提前记住 2–3 个又短又冷门的英文词，在 25 秒高压下比长难拼写词稳得多！
+        </div>
+        <div class="mini-card">
+          <strong>4. 别在最后 3 秒赌长难词</strong>
+          与其冒险拼写 Xoloitzcuintli 翻车，不如 1 秒敲出 Saluki 或 Puli，同样稳拿 +100 满分！
+        </div>
+      </div>
+    </article>
+
+    <section class="card" id="cheatsheet">
+      <h2>好拼又冷门：+100 高分速查词表（英文抢答必背）</h2>
+      <ul>
+        <li><strong>化学元素 (Elements)：</strong> Osmium, Iridium, Bismuth, Hafnium, Gallium, Vanadium</li>
+        <li><strong>国家首都 (World Capitals)：</strong> Vaduz, Suva, Apia, Baku, Riga, Skopje, Thimphu</li>
+        <li><strong>犬种 (Dog Breeds)：</strong> Puli, Saluki, Borzoi, Basenji, Whippet, Vizsla</li>
+        <li><strong>水果 (Fruits)：</strong> Yuzu, Quince, Loquat, Salak, Ackee, Feijoa, Rambutan</li>
+        <li><strong>乐器 (Instruments)：</strong> Erhu, Koto, Oud, Pipa, Zither, Theremin, Celesta</li>
+        <li><strong>太阳系卫星 (Solar Moons)：</strong> Mimas, Rhea, Dione, Oberon, Ariel, Miranda, Nereid</li>
+        <li><strong>编程语言 (Programming)：</strong> Ada, Awk, Elm, Gleam, Forth, Erlang, Prolog</li>
+      </ul>
+    </section>
+
+    <section class="cross-strip">
+      <strong style="color:#fff;font-size:1.05rem;">📚 浏览全部 12 类 +100 完整冷门词单（英文词库）</strong>
+      <div class="cross-links"><a href="../rare-us-states.html">美国各州 (+100)</a><a href="../rare-dog-breeds.html">犬种 (+100)</a><a href="../rare-elements.html">化学元素 (+100)</a><a href="../rare-world-capitals.html">国家首都 (+100)</a><a href="../rare-musical-instruments.html">乐器 (+100)</a><a href="../rare-fruits.html">水果 (+100)</a><a href="../rare-olympic-sports.html">奥运项目 (+100)</a><a href="../rare-ocean-animals.html">海洋生物 (+100)</a><a href="../rare-board-games.html">桌游 (+100)</a><a href="../rare-programming-languages.html">编程语言 (+100)</a><a href="../rare-pizza-toppings.html">披萨配料 (+100)</a><a href="../rare-moons-space.html">太阳系行星/卫星 (+100)</a></div>
+    </section>
+
+    <section class="cross-strip">
+      <strong style="color:#fff;font-size:1.05rem;">🎮 更多免费中文网页游戏与攻略工具</strong>
+      <div class="cross-links">
+        <a href="https://acfun233333-boop.github.io/snowman-smash/zh/">☃️ Snowman Smash 砸雪人 — 圣诞物理布娃娃游戏</a>
+        <a href="https://acfun233333-boop.github.io/london-most-wanted-guide/zh/">🚓 伦敦头号通缉犯 3D — 全 30 关中文图文攻略</a>
+        <a href="https://acfun233333-boop.github.io/nice-or-naughty-test/zh/">🎅 2026 圣诞老人乖孩子/淘气鬼测试</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>&copy; 2026 Krillion 练习器（中文版）。独立粉丝练习工具，与 krillion.io 无官方关联。</div>
+      <div>
+        <a href="../index.html">English</a> · <a href="index.html">中文</a> · <a href="../about.html">About</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>
