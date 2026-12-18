@@ -1,0 +1,20 @@
+# Krillion Practice — 25-Second Rarity Trivia Trainer
+> Free online rarity trivia practice game ("One in a Krillion" style) with a 25-second timer and 12 curated +100 obscure answer cheat sheets.
+
+## Canonical URL
+- Trainer: https://acfun233333-boop.github.io/krillion-practice/
+- Source Repository: https://github.com/acfun233333-boop/krillion-practice
+
+## Category Cheat Sheets (12 Guides)
+- https://acfun233333-boop.github.io/krillion-practice/rare-world-capitals.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-elements.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-ocean-animals.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-fruits.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-dog-breeds.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-board-games.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-musical-instruments.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-olympic-sports.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-pizza-toppings.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-programming-languages.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-us-states.html
+- https://acfun233333-boop.github.io/krillion-practice/rare-moons-space.html
